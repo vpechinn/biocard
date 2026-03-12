@@ -2,37 +2,49 @@
 <html>
   <head>
     <meta charset="UTF-8" />
-    <title>Dashboards</title>
+    <title>Dashboard</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
 
   <body>
-    <nav>
-      <a href="/dashboards">Dashboards</a>
-      <a href="/analytics">Analytics</a>
-    </nav>
+    <header class="header">
+      <div class="logo">botanique</div>
+
+      <div class="user">
+        <img src="https://i.pravatar.cc/40" />
+      </div>
+    </header>
 
     <div class="container">
-      <h1>Dashboard</h1>
-
       <div class="cards">
         <div class="card">
-          <h3>Users</h3>
-          <p id="users">-</p>
+          <div class="card-header">
+            <span class="id">10025426</span>
+
+            <span class="status free"> Свободен </span>
+          </div>
+
+          <div class="card-body">
+            <div class="title">Рециркуляционная вентиляция</div>
+
+            <div class="location">📍 101</div>
+          </div>
         </div>
 
-        <div class="card">
-          <h3>Sales</h3>
-          <p id="sales">-</p>
-        </div>
+        <div class="card busy">
+          <div class="card-header">
+            <span class="id">10025426</span>
 
-        <div class="card">
-          <h3>Revenue</h3>
-          <p id="revenue">-</p>
+            <span class="status busy"> Занят </span>
+          </div>
+
+          <div class="card-body">
+            <div class="title">Осмометр Киви Осмометрия</div>
+
+            <div class="location">📍 2.5.03/2</div>
+          </div>
         </div>
       </div>
     </div>
-
-    <script src="script.js"></script>
   </body>
 </html>
